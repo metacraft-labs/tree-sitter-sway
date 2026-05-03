@@ -11,6 +11,6 @@ fn main() {
     println!("cargo:rerun-if-changed={}", parser_path.to_str().unwrap());
     println!("cargo:rerun-if-changed={}", scanner_path.to_str().unwrap());
     c_config.file(&parser_path);
-    c_config.file(&scanner_path);    
+    c_config.file(&scanner_path);
     c_config.compile("parser-scanner");
 }
